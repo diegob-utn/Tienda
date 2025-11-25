@@ -1,0 +1,8 @@
+**/bin
+**/obj
+**/out
+**/.vs
+**/.vscode
+**/node_modules
+**/Properties/launchSettings.json
+**/appsettings.Development.json
